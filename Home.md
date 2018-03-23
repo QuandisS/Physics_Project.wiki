@@ -26,7 +26,7 @@ Also, several libraries for processing output to the terminal:
 * Generate additional logs with all possible information of the task
 * The ability to select "customization packages" (different planets and objects with different characteristics), and create your own.
 
-During the development, we will implement these capabilities of the program. And then, after the first release, there will be technical documentation for all files and most futsions.
+During the development, we will implement these capabilities of the program. And then, after the first release, there will be technical documentation for all files and most functions.
 
 ***
 _**And now, thank you for reading it!**_
