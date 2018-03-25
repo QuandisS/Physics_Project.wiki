@@ -29,4 +29,3 @@ Also, several libraries for processing output to the terminal:
 During the development, we will implement these capabilities of the program. And then, after the first release, there will be technical documentation for all files and most functions.
 
 ***
-_**And now, thank you for reading it!**_
