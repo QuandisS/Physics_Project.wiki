@@ -1,7 +1,7 @@
 # ****Welcome to the TTTH wiki!****
 ***
 ### TTTH - what is it?
- TTTH (Throw to the horizon) programm - is a small scientific program that allows you to solve and visualize some problems - "throw at angle to the horizon".
+ TTTH (Throw to the horizon) program - is a small scientific program that allows you to solve and visualize some problems - "throw at angle to the horizon".
 
 ***
 
